@@ -1,0 +1,1 @@
+AirVisual allows to 10,000 API calls per month.
