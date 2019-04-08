@@ -52,4 +52,4 @@ We can easily see now that we have information on location, weather, and polluti
 
 Now that we know how to use the Air Visual API, the next thing we will need is a dashboard platform to display the data.
 
-[<< Part 1: How to Use the AirVisual API](Part-1.-How-to-Use-the-AirVisual-API) - [Part 2: Initial State >>](Part-2.-Initial-State)
+[<< Getting Started](Getting-Started) - [Initial State >>](Initial-State)
