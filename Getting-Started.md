@@ -28,9 +28,7 @@ Let’s move into the new directory. To change directory’s, all you need to do
 
      $ cd airvisual
 
-Once we hit enter, you’ll see that we’re now in the airvisual directory.
-
-Let’s type ls to see what files we’ve installed in our directory.
+Once we hit enter, you’ll see that we’re now in the airvisual directory. Let’s type ls to see what files we’ve installed. You should seem something as follows:
 
      LICENSE   README.md   airquality.py
 
