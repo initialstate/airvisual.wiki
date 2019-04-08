@@ -34,13 +34,6 @@ Let’s type ls to see what files we’ve installed on our pi.
 
      LICENSE   README.md   airquality.py
 
-Here we see the we’ve got our readme document and python files. Let’s take a look at airquality.py. We’re going to use the nano command to open the text editor.
-
-Go ahead and type:
-
-     $ nano airquality.py
- 
-
-Here you can see all of the code we’ve prepared for you for this project. We’re not going to make any changes to this document just yet, but feel free to scroll around and see what we’re going to be doing later in this tutorial.
+We need some other items before we can edit the code so let's look at the Air Quality API next.
 
 [<< Introduction](home) - [Part 1: How to Use the AirVisual API >>](Part-1.-How-to-Use-the-AirVisual-API)
