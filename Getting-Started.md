@@ -36,4 +36,4 @@ Let’s type ls to see what files we’ve installed on our pi.
 
 We need some other items before we can edit the code so let's look at the Air Quality API next.
 
-[<< Introduction](home) - [Part 1: How to Use the AirVisual API >>](Part-1.-How-to-Use-the-AirVisual-API)
+[<< Introduction](home) - [AirVisual API >>](AirVisual-API)
