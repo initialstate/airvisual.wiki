@@ -30,7 +30,7 @@ Let’s move into the new directory. To change directory’s, all you need to do
 
 Once we hit enter, you’ll see that we’re now in the airvisual directory.
 
-Let’s type ls to see what files we’ve installed on our pi.
+Let’s type ls to see what files we’ve installed in our directory.
 
      LICENSE   README.md   airquality.py
 
