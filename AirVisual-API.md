@@ -43,7 +43,7 @@ I recommend using a [JSON formatter](https://jsonformatter.org/json-parser) to g
                     "aqius":10,
                     "mainus":"p2",
                     "aqicn":3,
-                    "maincn":"p2"
+                    "maincn":"p2"}
 
 We can easily see now that we have information on location, weather, and pollution. The two values we focus on for this project is the Air Quality Index US (aquis) and Main Pollutant (mainus). The Air Quality Index value tells us what the local air quality value is and how that pertains to your health. The color coded chart is below. The main pollutant tells us what is the main pollutant in the air is for your area (particulate matter, nitrogen oxide, ozone, carbon monoxide, sulfur oxide). These pollutants are typically byproducts of smoke stacks or vehicle emissions.
 
