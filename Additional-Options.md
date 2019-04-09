@@ -11,4 +11,7 @@ Another option if you don't want to run two separate programs is to put the air 
 ### Create A Single File with Both Weather & Air Quality
 And if you are feeling real bold, you can put some of the air quality code into your weather python script and just have a single script to run. It will require a little more coding effort than the other two options but it makes for a simplified program.
 
+### Stream Additional Information from the AirVisual API
+As you saw when we made a call to the AirVisual API, it has more information than just air quality. It also provides temperature, humidity, wind speed, wind direction, and atmospheric pressure. We can send that information to Initial State the same way we sent the air quality index value and main pollutant. It only requires you to write a few more if statements.
+
 [<< Air Quality Dashboard](Air-Quality-Dashboard)
