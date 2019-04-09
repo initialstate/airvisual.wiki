@@ -10,3 +10,5 @@ Another option if you don't want to run two separate programs is to put the air 
 
 ### Create A Single File with Both Weather & Air Quality
 And if you are feeling real bold, you can put some of the air quality code into your weather python script and just have a single script to run. It will require a little more coding effort than the other two options but it makes for a simplified program.
+
+[<< Air Quality Dashboard](Air-Quality-Dashboard)
