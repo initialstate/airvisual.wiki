@@ -30,9 +30,9 @@ I recommend using a [JSON formatter](https://jsonformatter.org/json-parser) to g
                 "weather":{
                     "ts":"2019-04-08T19:00:00.000Z",
                     "__v":0,
-                    'createdAt":"2019-04-08T19:04:18.662Z",
+                    "createdAt":"2019-04-08T19:04:18.662Z",
                     "hu":88,
-                    'ic":"04d",
+                    "ic":"04d",
                     "pr":1012,
                     "tp":18,
                     "updatedAt":"2019-04-08T19:46:53.140Z",
