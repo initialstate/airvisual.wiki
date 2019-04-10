@@ -14,4 +14,4 @@ And if you are feeling real bold, you can put some of the air quality code into 
 ### Stream Additional Information from the AirVisual API
 As you saw when we made a call to the AirVisual API, it has more information than just air quality. It also provides temperature, humidity, wind speed, wind direction, and atmospheric pressure. We can send that information to Initial State the same way we sent the air quality index value and main pollutant. It only requires you to write a few more if statements.
 
-[<< Air Quality Dashboard](Air-Quality-Dashboard) - [PyPortal Air Quality >>](PyPortal-Air-Quality)
+[<< Air Quality Dashboard](Air-Quality-Dashboard)
